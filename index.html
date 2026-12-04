@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100808">
+  <title>SIMO SHOP | Free Fire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" href="#">SIMO <span>SHOP</span></a>
+  <nav>
+    <a href="#diamonds">الجواهر</a>
+    <a href="#accounts">الحسابات</a>
+    <a href="#contact">التواصل</a>
+  </nav>
+  <a class="header-btn" href="#order">اطلب الآن</a>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="tag">🔥 متجر فري فاير</span>
+    <h1>SIMO <span>SHOP</span></h1>
+    <h2>متجرك الأول لعالم Free Fire</h2>
+    <p>اشحن جواهر فري فاير وتواصل معنا لشراء أو عرض حسابك.</p>
+    <a href="#diamonds" class="main-btn">اكتشف المتجر</a>
+  </div>
+  <div class="hero-icon">💎</div>
+</section>
+
+<section class="section" id="diamonds">
+  <div class="section-title">
+    <span>FREE FIRE</span>
+    <h2>💎 شحن الجواهر</h2>
+    <p>اختر الباقة المناسبة لك</p>
+  </div>
+
+  <div class="products" id="products"></div>
+</section>
+
+<section class="section order-section" id="order">
+  <div class="section-title">
+    <span>YOUR ORDER</span>
+    <h2>🛒 إتمام طلب الجواهر</h2>
+    <p>املأ المعلومات وسيتم إرسال طلبك إلى WhatsApp</p>
+  </div>
+
+  <form id="orderForm" class="form-card">
+    <label>الباقة المختارة</label>
+    <select id="selectedProduct" required>
+      <option value="">اختر باقة الجواهر</option>
+    </select>
+
+    <label>معرّف اللاعب Player ID</label>
+    <input id="playerId" type="text" placeholder="أدخل ID ديالك" required>
+
+    <label>اسم اللاعب</label>
+    <input id="playerName" type="text" placeholder="اسمك داخل اللعبة">
+
+    <label>طريقة الأداء</label>
+    <select id="payment" required>
+      <option value="">اختر طريقة الأداء</option>
+      <option>Maroc Telecom</option>
+      <option>Orange</option>
+      <option>M2T</option>
+      <option>Wafacash</option>
+    </select>
+
+    <label>ملاحظة (اختياري)</label>
+    <textarea id="orderNote" placeholder="أي معلومات إضافية..."></textarea>
+
+    <button class="main-btn full-btn" type="submit">إرسال الطلب عبر WhatsApp</button>
+  </form>
+</section>
+
+<section class="section" id="accounts">
+  <div class="section-title">
+    <span>ACCOUNT MARKET</span>
+    <h2>🎮 سوق حسابات Free Fire</h2>
+    <p>تواصل معنا لشراء حساب أو عرض حسابك للبيع</p>
+  </div>
+
+  <div class="account-grid">
+    <div class="account-card">
+      <div class="account-icon">🛍️</div>
+      <h3>شراء حساب</h3>
+      <p>تواصل معنا لمعرفة الحسابات المتوفرة وأثمنتها.</p>
+      <button class="main-btn full-btn" onclick="contactAccount('buy')">
+        أريد شراء حساب
+      </button>
+    </div>
+
+    <div class="account-card">
+      <div class="account-icon">💰</div>
+      <h3>بيع حسابك</h3>
+      <p>أرسل لنا معلومات العرض الأولية لمراجعتها.</p>
+      <button class="main-btn full-btn" onclick="showSellForm()">
+        أريد بيع حسابي
+      </button>
+    </div>
+  </div>
+
+  <form id="sellForm" class="form-card hidden">
+    <h3>📋 معلومات الحساب المعروض</h3>
+
+    <label>اسم الحساب أو وصفه</label>
+    <input id="accountName" type="text" placeholder="مثلاً: حساب فيه سكنات كثيرة" required>
+
+    <label>الثمن المطلوب بالدرهم</label>
+    <input id="accountPrice" type="number" min="1" placeholder="مثلاً: 500" required>
+
+    <label>تفاصيل إضافية</label>
+    <textarea id="accountDetails" placeholder="صف الحساب والسكنات الموجودة فيه..."></textarea>
+
+    <button type="submit" class="main-btn full-btn">إرسال العرض عبر WhatsApp</button>
+  </form>
+
+  <p class="warning">
+    ⚠️ لا ترسل كلمة المرور أو رموز التحقق أو معلومات استرداد الحساب.
+    تأكد من ملكية الحساب، وانتبه إلى أن نقل الحسابات قد يخالف شروط Garena.
+  </p>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="section-title">
+    <span>CONTACT US</span>
+    <h2>📞 تواصل معنا</h2>
+    <p>نحن هنا لمساعدتك</p>
+  </div>
+
+  <div class="contact-card">
+    <div class="whatsapp-icon">☘</div>
+    <h3>SIMO SHOP</h3>
+    <p>WhatsApp: 0776414023</p>
+    <a class="main-btn" href="https://wa.me/212776414023" target="_blank" rel="noopener">
+      تواصل عبر WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer>
+  <h2>SIMO <span>SHOP</span></h2>
+  <p>متجر Free Fire للجواهر والحسابات</p>
+  <p>© 2026 SIMO SHOP - جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
