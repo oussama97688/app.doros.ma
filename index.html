@@ -2,151 +2,134 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#100808">
-  <title>SIMO SHOP | Free Fire</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#13090c">
+<title>OUSSAMA CREAT</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header class="header">
-  <a class="logo" href="#">SIMO <span>SHOP</span></a>
-  <nav>
-    <a href="#diamonds">الجواهر</a>
-    <a href="#accounts">الحسابات</a>
-    <a href="#contact">التواصل</a>
-  </nav>
-  <a class="header-btn" href="#order">اطلب الآن</a>
+<header>
+  <a class="logo" href="#">OUSSAMA <span>CREAT</span></a>
+  <a class="top-btn" href="#order">اطلب الآن</a>
 </header>
 
 <section class="hero">
-  <div class="hero-content">
-    <span class="tag">🔥 متجر فري فاير</span>
-    <h1>SIMO <span>SHOP</span></h1>
-    <h2>متجرك الأول لعالم Free Fire</h2>
-    <p>اشحن جواهر فري فاير وتواصل معنا لشراء أو عرض حسابك.</p>
-    <a href="#diamonds" class="main-btn">اكتشف المتجر</a>
-  </div>
-  <div class="hero-icon">💎</div>
+  <div class="tag">🔥 DIGITAL CREATION STUDIO</div>
+  <h1>فكرتك تستاهل<br>تولي <span>تطبيق!</span></h1>
+  <p>نصايبو ليك تطبيقات ومواقع احترافية حسب اختيارك وبأثمنة مناسبة.</p>
+  <a class="main-btn" href="#services">اكتشف خدماتنا 🚀</a>
+  <div class="phone">📞 0779583670</div>
 </section>
 
-<section class="section" id="diamonds">
-  <div class="section-title">
-    <span>FREE FIRE</span>
-    <h2>💎 شحن الجواهر</h2>
-    <p>اختر الباقة المناسبة لك</p>
+<section id="services">
+  <div class="heading">
+    <h2>خدماتنا وأثمنتنا</h2>
+    <p>اختار الخدمة المناسبة ليك</p>
   </div>
 
-  <div class="products" id="products"></div>
+  <div class="services">
+
+    <div class="card">
+      <div class="emoji">📱</div>
+      <h3>تطبيق الهاتف</h3>
+      <p>تصميم تطبيق حسب فكرتك واحتياجاتك.</p>
+      <div class="price">50 DH</div>
+      <button onclick="chooseService('تطبيق الهاتف',50)">اختار الخدمة</button>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🌐</div>
+      <h3>المواقع الإلكترونية</h3>
+      <p>مواقع شخصية وتجارية واحترافية.</p>
+      <div class="price">35 DH</div>
+      <button onclick="chooseService('المواقع الإلكترونية',35)">اختار الخدمة</button>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎮</div>
+      <h3>تطبيق الألعاب</h3>
+      <p>تصميم وبرمجة مشاريع الألعاب.</p>
+      <div class="price">100 DH</div>
+      <button onclick="chooseService('تطبيق الألعاب',100)">اختار الخدمة</button>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🛒</div>
+      <h3>تطبيق المتاجر</h3>
+      <p>متجر إلكتروني خاص بمنتجاتك.</p>
+      <div class="price">90 DH</div>
+      <button onclick="chooseService('تطبيق المتاجر',90)">اختار الخدمة</button>
+    </div>
+
+  </div>
 </section>
 
-<section class="section order-section" id="order">
-  <div class="section-title">
-    <span>YOUR ORDER</span>
-    <h2>🛒 إتمام طلب الجواهر</h2>
-    <p>املأ المعلومات وسيتم إرسال طلبك إلى WhatsApp</p>
+<section class="order-section" id="order">
+  <div class="heading">
+    <h2>اطلب مشروعك ❤️</h2>
+    <p>عمر المعلومات وصيفط الطلب ديالك</p>
   </div>
 
-  <form id="orderForm" class="form-card">
-    <label>الباقة المختارة</label>
-    <select id="selectedProduct" required>
-      <option value="">اختر باقة الجواهر</option>
+  <form id="orderForm">
+
+    <label>الاسم الكامل</label>
+    <input id="name" type="text" placeholder="الاسم ديالك" required>
+
+    <label>رقم الهاتف</label>
+    <input id="phone" type="tel" placeholder="رقم الهاتف ديالك" required>
+
+    <label>اختار الخدمة</label>
+    <select id="service" required>
+      <option value="">اختار الخدمة</option>
+      <option value="تطبيق الهاتف">تطبيق الهاتف - 50 DH</option>
+      <option value="المواقع الإلكترونية">المواقع الإلكترونية - 35 DH</option>
+      <option value="تطبيق الألعاب">تطبيق الألعاب - 100 DH</option>
+      <option value="تطبيق المتاجر">تطبيق المتاجر - 90 DH</option>
     </select>
 
-    <label>معرّف اللاعب Player ID</label>
-    <input id="playerId" type="text" placeholder="أدخل ID ديالك" required>
+    <div class="total-box">
+      <span>ثمن الخدمة:</span>
+      <strong id="price">0 DH</strong>
+    </div>
 
-    <label>اسم اللاعب</label>
-    <input id="playerName" type="text" placeholder="اسمك داخل اللعبة">
+    <label>اسم المشروع</label>
+    <input id="projectName" type="text" placeholder="اسم التطبيق أو الموقع">
+
+    <label>شرح الفكرة ديالك</label>
+    <textarea id="details" rows="5" placeholder="شرح لينا شنو بغيتي نصاوبو ليك..." required></textarea>
 
     <label>طريقة الأداء</label>
-    <select id="payment" required>
-      <option value="">اختر طريقة الأداء</option>
-      <option>Maroc Telecom</option>
-      <option>Orange</option>
-      <option>M2T</option>
-      <option>Wafacash</option>
-    </select>
+    <div class="payments">
+      <label class="pay">
+        <input type="radio" name="payment" value="Orange Money" required>
+        <span>🟠 ORANGE MONEY</span>
+      </label>
+      <label class="pay">
+        <input type="radio" name="payment" value="Cash">
+        <span>💵 CASH</span>
+      </label>
+    </div>
 
-    <label>ملاحظة (اختياري)</label>
-    <textarea id="orderNote" placeholder="أي معلومات إضافية..."></textarea>
+    <p class="note">الأداء يتم بعد الاتفاق على تفاصيل المشروع وتأكيد الثمن.</p>
 
-    <button class="main-btn full-btn" type="submit">إرسال الطلب عبر WhatsApp</button>
+    <button class="send" type="submit">📲 أرسل الطلب عبر واتساب</button>
   </form>
 </section>
 
-<section class="section" id="accounts">
-  <div class="section-title">
-    <span>ACCOUNT MARKET</span>
-    <h2>🎮 سوق حسابات Free Fire</h2>
-    <p>تواصل معنا لشراء حساب أو عرض حسابك للبيع</p>
-  </div>
-
-  <div class="account-grid">
-    <div class="account-card">
-      <div class="account-icon">🛍️</div>
-      <h3>شراء حساب</h3>
-      <p>تواصل معنا لمعرفة الحسابات المتوفرة وأثمنتها.</p>
-      <button class="main-btn full-btn" onclick="contactAccount('buy')">
-        أريد شراء حساب
-      </button>
-    </div>
-
-    <div class="account-card">
-      <div class="account-icon">💰</div>
-      <h3>بيع حسابك</h3>
-      <p>أرسل لنا معلومات العرض الأولية لمراجعتها.</p>
-      <button class="main-btn full-btn" onclick="showSellForm()">
-        أريد بيع حسابي
-      </button>
-    </div>
-  </div>
-
-  <form id="sellForm" class="form-card hidden">
-    <h3>📋 معلومات الحساب المعروض</h3>
-
-    <label>اسم الحساب أو وصفه</label>
-    <input id="accountName" type="text" placeholder="مثلاً: حساب فيه سكنات كثيرة" required>
-
-    <label>الثمن المطلوب بالدرهم</label>
-    <input id="accountPrice" type="number" min="1" placeholder="مثلاً: 500" required>
-
-    <label>تفاصيل إضافية</label>
-    <textarea id="accountDetails" placeholder="صف الحساب والسكنات الموجودة فيه..."></textarea>
-
-    <button type="submit" class="main-btn full-btn">إرسال العرض عبر WhatsApp</button>
-  </form>
-
-  <p class="warning">
-    ⚠️ لا ترسل كلمة المرور أو رموز التحقق أو معلومات استرداد الحساب.
-    تأكد من ملكية الحساب، وانتبه إلى أن نقل الحسابات قد يخالف شروط Garena.
-  </p>
-</section>
-
-<section class="contact-section" id="contact">
-  <div class="section-title">
-    <span>CONTACT US</span>
-    <h2>📞 تواصل معنا</h2>
-    <p>نحن هنا لمساعدتك</p>
-  </div>
-
-  <div class="contact-card">
-    <div class="whatsapp-icon">☘</div>
-    <h3>SIMO SHOP</h3>
-    <p>WhatsApp: 0776414023</p>
-    <a class="main-btn" href="https://wa.me/212776414023" target="_blank" rel="noopener">
-      تواصل عبر WhatsApp
-    </a>
-  </div>
+<section class="contact">
+  <h2>باغي تصاوب تطبيقك؟ 🚀</h2>
+  <p>تواصل معانا مباشرة</p>
+  <a href="https://wa.me/212779583670" target="_blank">تواصل عبر واتساب</a>
+  <h3>0779583670</h3>
 </section>
 
 <footer>
-  <h2>SIMO <span>SHOP</span></h2>
-  <p>متجر Free Fire للجواهر والحسابات</p>
-  <p>© 2026 SIMO SHOP - جميع الحقوق محفوظة</p>
+  <h2>OUSSAMA <span>CREAT</span></h2>
+  <p>نحوّل أفكارك إلى مشاريع رقمية ❤️</p>
+  <p>© 2026 OUSSAMA CREAT</p>
 </footer>
 
 <script src="script.js"></script>
